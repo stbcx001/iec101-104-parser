@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DeviceDB Codec="2" FormatVersion="0.90" AsduAddr="1" Model="PDZ920" Protocol="3" Version="1.0.0" Date="2026-08-29 22:06:23" PhyType="2" LinkAddr="1">
+    <Data>
+        <Group Independent="false" Type="1" Desc="遥信" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0001" Unit0="" Type="SPI" Invert="false" Val="" Desc="交流失电" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0002" Unit0="" Type="SPI" Invert="false" Val="" Desc="遥控软压板" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0003" Unit0="" Type="SPI" Invert="false" Val="" Desc="开关合位" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0004" Unit0="" Type="SPI" Invert="false" Val="" Desc="开关分位" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="未储能上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0005" Unit0="" Type="SPI" Invert="false" Val="" Desc="弹簧未储能" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0006" Unit0="" Type="SPI" Invert="false" Val="" Desc="远方信号" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="短路保护跳闸动作上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0007" Unit0="" Type="SPI" Invert="false" Val="" Desc="短路保护跳闸" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="三相发生任一相过流即发短路事故总信号" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0008" Unit0="" Type="SPI" Invert="false" Val="" Desc="短路事故总" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0009" Unit0="" Type="SPI" Invert="false" Val="" Desc="A相过流I段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x000a" Unit0="" Type="SPI" Invert="false" Val="" Desc="B相过流I段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x000b" Unit0="" Type="SPI" Invert="false" Val="" Desc="C相过流I段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x000c" Unit0="" Type="SPI" Invert="false" Val="" Desc="A相过流II段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x000d" Unit0="" Type="SPI" Invert="false" Val="" Desc="B相过流II段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x000e" Unit0="" Type="SPI" Invert="false" Val="" Desc="C相过流II段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x000f" Unit0="" Type="SPI" Invert="false" Val="" Desc="A相过流III段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0010" Unit0="" Type="SPI" Invert="false" Val="" Desc="B相过流III段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0011" Unit0="" Type="SPI" Invert="false" Val="" Desc="C相过流III段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="零序过流跳闸动作上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0012" Unit0="" Type="SPI" Invert="false" Val="" Desc="接地保护跳闸" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="零序过流为1时上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0013" Unit0="" Type="SPI" Invert="false" Val="" Desc="接地事故总" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0014" Unit0="" Type="SPI" Invert="false" Val="" Desc="零序过流I段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0015" Unit0="" Type="SPI" Invert="false" Val="" Desc="零序过流II段" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="告警上送1" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0016" Unit0="" Type="SPI" Invert="false" Val="" Desc="小电流接地" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0017" Unit0="" Type="SPI" Invert="false" Val="" Desc="单侧得电合闸" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0018" Unit0="" Type="SPI" Invert="false" Val="" Desc="失电分闸" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="根据电压时间型FA逻辑引起的正向闭锁、反向闭锁、双侧有压闭锁" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x0019" Unit0="" Type="SPI" Invert="false" Val="" Desc="自动闭锁" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="遥控分闸、终端手动分闸、本体手动分闸等引起的合闸闭锁" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x001a" Unit0="" Type="SPI" Invert="false" Val="" Desc="手动闭锁" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x001b" Unit0="" Type="SPI" Invert="false" Val="" Desc="重合闸动作" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x001c" Unit0="" Type="SPI" Invert="false" Val="" Desc="后加速动作" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x001d" Unit0="" Type="SPI" Invert="false" Val="" Desc="控制回路断线" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x001e" Unit0="" Type="SPI" Invert="false" Val="" Desc="孤岛解列动作总" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x001f" Unit0="" Type="SPI" Invert="false" Val="" Desc="逆功率动作" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x0020" Unit0="" Type="SPI" Invert="false" Val="" Desc="同期合闸动作" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="0" Desc="遥测" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="进线" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4001" Unit0="kV" Type="Float" Invert="false" Val="" Desc="A相电压" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="进线" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4002" Unit0="kV" Type="Float" Invert="false" Val="" Desc="B相电压" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="进线" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4003" Unit0="kV" Type="Float" Invert="false" Val="" Desc="C相电压" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4004" Unit0="kV" Type="Float" Invert="false" Val="" Desc="零序电压" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4005" Unit0="V" Type="Float" Invert="false" Val="" Desc="后备电源电压" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4006" Unit0="" Type="Float" Invert="false" Val="" Desc="经度" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4007" Unit0="" Type="Float" Invert="false" Val="" Desc="纬度" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4008" Unit0="A" Type="Float" Invert="false" Val="" Desc="A相电流" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4009" Unit0="A" Type="Float" Invert="false" Val="" Desc="B相电流" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x400a" Unit0="A" Type="Float" Invert="false" Val="" Desc="C相电流" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x400b" Unit0="A" Type="Float" Invert="false" Val="" Desc="零序电流" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x400c" Unit0="kW" Type="Float" Invert="false" Val="" Desc="三相总有功" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x400d" Unit0="kvar" Type="Float" Invert="false" Val="" Desc="三相总无功" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x400e" Unit0="" Type="Float" Invert="false" Val="" Desc="功率因数" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x400f" Unit0="Hz" Type="Float" Invert="false" Val="" Desc="频率" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4010" Unit0="℃" Type="Float" Invert="false" Val="" Desc="温度" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="-" DisplayMode="0" IOA="0x4011" Unit0="%" Type="Float" Invert="false" Val="" Desc="湿度" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="2" Desc="遥控" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x6001" Unit0="" Type="SPI" Invert="false" Val="" Desc="软压板遥控" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x6002" Unit0="" Type="SPI" Invert="false" Val="" Desc="装置复归（遥控重启终端）" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x6003" Unit0="" Type="SPI" Invert="false" Val="" Desc="开关分/合闸控制" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="固有参数" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8001" Unit0="" Type="String" Invert="false" Val="" Desc="终端类型" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8002" Unit0="" Type="String" Invert="false" Val="" Desc="终端操作系统" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8003" Unit0="" Type="String" Invert="false" Val="" Desc="终端制造商" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8004" Unit0="" Type="String" Invert="false" Val="" Desc="终端硬件版本" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8005" Unit0="" Type="String" Invert="false" Val="" Desc="终端软件版本" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8006" Unit0="" Type="String" Invert="false" Val="" Desc="终端软件版本校验码" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8007" Unit0="" Type="String" Invert="false" Val="" Desc="终端通信规约类型" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8008" Unit0="" Type="String" Invert="false" Val="" Desc="终端出厂型号" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8009" Unit0="" Type="String" Invert="false" Val="" Desc="终端ID号" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x800a" Unit0="" Type="String" Invert="false" Val="" Desc="终端网卡MAC地址" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="24年第一批" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x800b" Unit0="" Type="String" Invert="false" Val="" Desc="设备批次" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="深度融合" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x800c" Unit0="" Type="String" Invert="false" Val="" Desc="设备类型" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="填写一次开关制造商；可通过统一运维工具修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x800d" Unit0="" Type="String" Invert="false" Val="" Desc="开关制造商" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="通讯参数" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x800e" Unit0="" Type="String" Invert="false" Val="" Desc="参数版本" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="只读" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x800f" Unit0="" Type="String" Invert="false" Val="" Desc="SIM卡IP地址" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8010" Unit0="" Type="String" Invert="false" Val="" Desc="本机网口1IP地址" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8011" Unit0="" Type="Int" Invert="false" Val="" Desc="本机网口1端口号" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8012" Unit0="" Type="String" Invert="false" Val="" Desc="网口1主站IP地址" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8013" Unit0="" Type="String" Invert="false" Val="" Desc="本机网口2 IP地址" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8014" Unit0="" Type="Int" Invert="false" Val="" Desc="本机网口2端口号" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8015" Unit0="" Type="String" Invert="false" Val="" Desc="本机网口2掩码" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8016" Unit0="" Type="String" Invert="false" Val="" Desc="本机网口2网关" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8017" Unit0="" Type="String" Invert="false" Val="" Desc="网口2主站IP地址" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8018" Unit0="" Type="String" Invert="false" Val="" Desc="SIM卡APN" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8019" Unit0="" Type="String" Invert="false" Val="" Desc="服务器IP地址" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x801a" Unit0="" Type="Int" Invert="false" Val="" Desc="服务器端口号" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x801b" Unit0="" Type="String" Invert="false" Val="" Desc="服务器IP地址 备用" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x801c" Unit0="" Type="Int" Invert="false" Val="" Desc="服务器端口号 备用" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x801d" Unit0="秒" Type="Float" Invert="false" Val="" Desc="TCP重连时间间隔" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x801e" Unit0="" Type="Float" Invert="false" Val="" Desc="休眠重连次数" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x801f" Unit0="" Type="Float" Invert="false" Val="" Desc="重启前重连次数" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8020" Unit0="秒" Type="Float" Invert="false" Val="" Desc="休眠时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8021" Unit0="" Type="Float" Invert="false" Val="" Desc="蓝牙登录密码" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="可修改" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8022" Unit0="" Type="Float" Invert="false" Val="" Desc="蓝牙参数设置密码" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8023" Unit0="" Type="String" Invert="false" Val="" Desc="安全加密芯片序列号" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="运行参数" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="对应二次值0.1A" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8024" Unit0="额定比例" Type="Float" Invert="false" Val="" Desc="电流死区" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="对应二次值2V" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8025" Unit0="额定比例" Type="Float" Invert="false" Val="" Desc="交流电压死区" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="对应值DC 0.48V" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8026" Unit0="额定比例" Type="Float" Invert="false" Val="" Desc="直流电压死区" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8027" Unit0="额定比例" Type="Float" Invert="false" Val="" Desc="功率死区" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8028" Unit0="Hz" Type="Float" Invert="false" Val="" Desc="频率死区" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8029" Unit0="额定比例" Type="Float" Invert="false" Val="" Desc="功率因数死区" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x802a" Unit0="V" Type="Float" Invert="false" Val="" Desc="电压传感器一次额定" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="按标准变比" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x802b" Unit0="V" Type="Float" Invert="false" Val="" Desc="电压传感器二次额定" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1~150（二次值线电压百分比）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x802c" Unit0="%" Type="Float" Invert="false" Val="" Desc="低电压报警门限值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x802d" Unit0="秒" Type="Float" Invert="false" Val="" Desc="低电压报警周期" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1~150（二次值线电压百分比）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x802e" Unit0="%" Type="Float" Invert="false" Val="" Desc="过电压报警门限值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x802f" Unit0="秒" Type="Float" Invert="false" Val="" Desc="过电压报警周期" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="二次值相电流" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8030" Unit0="A" Type="Float" Invert="false" Val="" Desc="重载报警门限值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8031" Unit0="秒" Type="Float" Invert="false" Val="" Desc="重载报警周期" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="二次值相电流" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8032" Unit0="A" Type="Float" Invert="false" Val="" Desc="过载报警门限值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8033" Unit0="秒" Type="Float" Invert="false" Val="" Desc="过载报警周期" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～3000" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8034" Unit0="秒" Type="Float" Invert="false" Val="" Desc="开入量采集防抖时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8035" Unit0="秒" Type="Float" Invert="false" Val="" Desc="分闸输出脉冲保持时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8036" Unit0="秒" Type="Float" Invert="false" Val="" Desc="合闸输出脉冲保持时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8037" Unit0="天" Type="Float" Invert="false" Val="" Desc="蓄电池自动活化周期" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8038" Unit0="时" Type="Float" Invert="false" Val="" Desc="蓄电池自动活化时刻" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1：投入/0：退出" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8039" Unit0="" Type="Boolean" Invert="false" Val="" Desc="录波投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1：投入/0：退出" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x803a" Unit0="" Type="Boolean" Invert="false" Val="" Desc="手动触发录波" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.05～150.00（二次值零序电流）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x803b" Unit0="A" Type="Float" Invert="false" Val="" Desc="零序电流突变启动录波定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.05～300.00（二次值零序电压）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x803c" Unit0="V" Type="Float" Invert="false" Val="" Desc="零序电压突变启动录波定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x803d" Unit0="秒" Type="Float" Invert="false" Val="" Desc="SOE分辨率" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x803e" Unit0="V" Type="Float" Invert="false" Val="" Desc="零序电压传感器一次额定" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="按标准变比" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x803f" Unit0="V" Type="Float" Invert="false" Val="" Desc="零序电压传感器二次额定" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8040" Unit0="A" Type="Float" Invert="false" Val="" Desc="相电流一次额定" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="按标准变比" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8041" Unit0="A" Type="Float" Invert="false" Val="" Desc="相电流二次额定" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8042" Unit0="A" Type="Float" Invert="false" Val="" Desc="零序电流一次额定" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="按标准变比" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8043" Unit0="A" Type="Float" Invert="false" Val="" Desc="零序电流二次额定" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="对应二次值0.1A" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8044" Unit0="额定比例" Type="Float" Invert="false" Val="" Desc="交流电流零漂值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="对应二次值2V" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8045" Unit0="额定比例" Type="Float" Invert="false" Val="" Desc="交流电压零漂值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="对应值DC 0.48V" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8046" Unit0="额定比例" Type="Float" Invert="false" Val="" Desc="直流电压零漂值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8047" Unit0="额定比例" Type="Float" Invert="false" Val="" Desc="功率零漂值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8048" Unit0="Hz" Type="Float" Invert="false" Val="" Desc="频率零漂值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8049" Unit0="额定比例" Type="Float" Invert="false" Val="" Desc="功率因素零漂值" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="故障复归" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1：投入/0：退出" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8820" Unit0="" Type="Boolean" Invert="false" Val="" Desc="故障指示灯自动复归投入" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="24小时" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8821" Unit0="秒" Type="Float" Invert="false" Val="" Desc="故障指示灯自动复归时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8822" Unit0="秒" Type="Float" Invert="false" Val="" Desc="故障遥信保持时间" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="就地FA" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：联络；1：分段" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8823" Unit0="" Type="Boolean" Invert="false" Val="" Desc="联络分段模式" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1：投入；0：退出" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8824" Unit0="" Type="Boolean" Invert="false" Val="" Desc="就地FA投入" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0退出；1：自适应综合型；2：电压时间型" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8825" Unit0="" Type="Int" Invert="false" Val="" Desc="就地型FA模式" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～1000.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8826" Unit0="秒" Type="Float" Invert="false" Val="" Desc="失压延时跳闸时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.00-600.00，联络模式下，单侧失压启动计时,在延时合闸时间内，若满足相应闭锁条件，应启动闭锁" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8827" Unit0="秒" Type="Float" Invert="false" Val="" Desc="自动转供电延时合闸时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1~150（二次值线电压百分比）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8828" Unit0="%" Type="Float" Invert="false" Val="" Desc="无压定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1~150（二次值线电压百分比）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8829" Unit0="%" Type="Float" Invert="false" Val="" Desc="有压定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～1000.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x882a" Unit0="秒" Type="Float" Invert="false" Val="" Desc="X时间定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～1000.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x882b" Unit0="秒" Type="Float" Invert="false" Val="" Desc="Y时间定值" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="过流保护" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8840" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅰ段告警投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入（联动告警投入）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8841" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅰ段出口投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8842" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅰ段方向投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：指向母线(电源) ；1：指向线路(负荷)" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8843" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅰ段方向指向" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.05～150.00（二次值相电流）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8844" Unit0="A" Type="Float" Invert="false" Val="" Desc="过流Ⅰ段定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0～100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8845" Unit0="秒" Type="Float" Invert="false" Val="" Desc="过流Ⅰ段时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8846" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅱ段告警投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入（联动告警投入）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8847" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅱ段出口投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8848" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅱ段方向投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：指向母线(电源) ；1：指向线路(负荷)" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8849" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅱ段方向指向" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.05～150.00（二次值相电流）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x884a" Unit0="A" Type="Float" Invert="false" Val="" Desc="过流Ⅱ段定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0～100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x884b" Unit0="秒" Type="Float" Invert="false" Val="" Desc="过流Ⅱ段时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x884c" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅲ段告警投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入（联动告警投入）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x884d" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅲ段出口投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x884e" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅲ段方向投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：指向母线(电源) ；1：指向线路(负荷)" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x884f" Unit0="" Type="Boolean" Invert="false" Val="" Desc="过流Ⅲ段方向指向" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.05～150.00（二次值相电流）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8850" Unit0="A" Type="Float" Invert="false" Val="" Desc="过流Ⅲ段定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0～100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8851" Unit0="秒" Type="Float" Invert="false" Val="" Desc="过流Ⅲ段时间" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="零序保护" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8852" Unit0="" Type="Boolean" Invert="false" Val="" Desc="零序过流Ⅰ段告警投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入（联动告警投入）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8853" Unit0="" Type="Boolean" Invert="false" Val="" Desc="零序过流Ⅰ段出口投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.05～150.00（二次值零序电流）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8854" Unit0="A" Type="Float" Invert="false" Val="" Desc="零序过流Ⅰ段定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0～100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8855" Unit0="秒" Type="Float" Invert="false" Val="" Desc="零序过流Ⅰ段时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8856" Unit0="" Type="Boolean" Invert="false" Val="" Desc="零序过流Ⅱ段告警投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入（联动告警投入）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8857" Unit0="" Type="Boolean" Invert="false" Val="" Desc="零序过流Ⅱ段出口投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.05～150.00（二次值零序电流）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8858" Unit0="A" Type="Float" Invert="false" Val="" Desc="零序过流Ⅱ段定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0～100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8859" Unit0="秒" Type="Float" Invert="false" Val="" Desc="零序过流Ⅱ段时间" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="接地保护" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x885a" Unit0="" Type="Boolean" Invert="false" Val="" Desc="小电流接地告警投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入（联动告警投入）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x885b" Unit0="" Type="Boolean" Invert="false" Val="" Desc="小电流接地出口投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x885c" Unit0="" Type="Boolean" Invert="false" Val="" Desc="零序电流反极性投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0～100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x885d" Unit0="秒" Type="Float" Invert="false" Val="" Desc="小电流接地出口延时时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.005～150.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x885e" Unit0="A" Type="Float" Invert="false" Val="" Desc="零序电流启动值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="只读" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x885f" Unit0="秒" Type="Float" Invert="false" Val="" Desc="小电流接地告警延时时间" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="短路保护（过流保护、零序保护）重合闸" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8860" Unit0="" Type="Boolean" Invert="false" Val="" Desc="短路保护重合闸投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：无检定；1：检一侧有压一侧无压；2：检同期；3：检一侧有压一侧无压+检同期" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8861" Unit0="" Type="Int" Invert="false" Val="" Desc="重合闸出口方式" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～600.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8862" Unit0="秒" Type="Float" Invert="false" Val="" Desc="短路保护重合闸时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8863" Unit0="" Type="Boolean" Invert="false" Val="" Desc="短路保护后加速投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.05～150.00（二次值相电流）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8864" Unit0="A" Type="Float" Invert="false" Val="" Desc="过流后加速电流定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0～100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8865" Unit0="秒" Type="Float" Invert="false" Val="" Desc="过流后加速时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.05～150.00（二次值零序电流）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8866" Unit0="A" Type="Float" Invert="false" Val="" Desc="零序后加速电流定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0～100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8867" Unit0="秒" Type="Float" Invert="false" Val="" Desc="零序后加速时间" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="接地保护重合闸" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出； 1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8868" Unit0="" Type="Boolean" Invert="false" Val="" Desc="接地保护重合闸投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～600.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8869" Unit0="秒" Type="Float" Invert="false" Val="" Desc="接地保护重合闸时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出； 1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x886a" Unit0="" Type="Boolean" Invert="false" Val="" Desc="接地保护后加速投退" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0～100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x886b" Unit0="秒" Type="Float" Invert="false" Val="" Desc="接地保护后加速时间" Assoc="0x0000"/>
+        </Group>
+        <Group Independent="false" Type="4" Desc="分布式保护功能" FixedZone="false" FixedZoneNum="0" Factory="false">
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x886c" Unit0="" Type="Boolean" Invert="false" Val="" Desc="孤岛保护告警投入" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x886d" Unit0="" Type="Boolean" Invert="false" Val="" Desc="孤岛保护出口投入" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1~150（对应二次相电压百分比）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x886e" Unit0="%" Type="Float" Invert="false" Val="" Desc="过压保护定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～1000.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x886f" Unit0="秒" Type="Float" Invert="false" Val="" Desc="过压保护时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1~150（对应二次相电压百分比）" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8870" Unit0="%" Type="Float" Invert="false" Val="" Desc="欠压保护定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～1000.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8871" Unit0="秒" Type="Float" Invert="false" Val="" Desc="欠压保护时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1.00~100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8872" Unit0="Hz" Type="Float" Invert="false" Val="" Desc="过频保护定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～1000.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8873" Unit0="秒" Type="Float" Invert="false" Val="" Desc="过频保护时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="1.00~100.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8874" Unit0="Hz" Type="Float" Invert="false" Val="" Desc="欠频保护定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～1000.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8875" Unit0="秒" Type="Float" Invert="false" Val="" Desc="欠频保护时间" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8876" Unit0="" Type="Boolean" Invert="false" Val="" Desc="同期检测投入" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8877" Unit0="" Type="Boolean" Invert="false" Val="" Desc="逆功率保护告警投入" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0：退出；1：投入" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8878" Unit0="" Type="Boolean" Invert="false" Val="" Desc="逆功率保护出口投入" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="二次值" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x8879" Unit0="W" Type="Float" Invert="false" Val="" Desc="逆功率保护定值" Assoc="0x0000"/>
+            <Object Scaling="0" Rating="0" Ratio="1" Min="" Step="" Alias="0.01～1000.00" Editable="true" Max="" Unit1="" DisplayMode="0" IOA="0x887a" Unit0="秒" Type="Float" Invert="false" Val="" Desc="逆功率保护时间" Assoc="0x0000"/>
+        </Group>
+    </Data>
+    <Virtual/>
+    <Functions>
+        <Fun Type="103" Desc="文件读写"/>
+    </Functions>
+</DeviceDB>
