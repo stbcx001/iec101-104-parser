@@ -52,7 +52,7 @@ class RawFrame:
 
     @property
     def hex(self):
-        return " ".join("%02X" % b for b in self.data)
+        return self.data.hex(" ").upper()
 
 
 @dataclass
@@ -142,6 +142,9 @@ def _try_104(data, i):
         return None
     if ctrl[0] & 0x01 == 0:
         kind = "i"
+        # I 帧至少包含 4 字节 APCI + 2 字节 ASDU（TI/VSQ），L<6 属畸形帧
+        if L < 6:
+            return None
     elif ctrl[0] & 0x03 == 1:
         kind = "s"
         if L != 4:
@@ -160,18 +163,34 @@ def extract_frames(data, proto_hint="auto"):
     """从字节流中提取全部链路帧。
 
     返回 (frames, leftovers) —— leftovers 为未能识别的字节数。
+    扫描时直接跳到下一个可能的启动字符（0x68 / 0x10），避免逐字节 Python 循环。
     """
     frames = []
     i = 0
     n = len(data)
     consumed = 0
+    allow_101 = proto_hint in ("auto", "101")
+    allow_104 = proto_hint in ("auto", "104")
+    allow_fixed = proto_hint != "104"
     while i < n:
+        if data[i] != C.START_BYTE and not (allow_fixed and data[i] == C.START_FIXED):
+            j68 = data.find(b"\x68", i + 1)
+            j10 = data.find(b"\x10", i + 1) if allow_fixed else -1
+            if j68 < 0:
+                i = j10
+            elif j10 < 0:
+                i = j68
+            else:
+                i = j68 if j68 < j10 else j10
+            if i < 0:
+                break
+            continue
         fr = None
-        if proto_hint in ("auto", "101"):
+        if allow_101:
             fr = _try_101_variable(data, i)
             if fr is None:
                 fr = _try_101_fixed(data, i)
-        if fr is None and proto_hint in ("auto", "104"):
+        if fr is None and allow_104:
             fr = _try_104(data, i)
         if fr is None and proto_hint == "104":
             # 强制 104 时也允许 101 帧混入（部分主站日志会混装）
@@ -391,7 +410,8 @@ def parse_link(fr: RawFrame, layout: Layout) -> LinkInfo:
             info.recv_seq = recv
             info.detail = "接收序号N(R)=%d" % recv
         else:
-            func = ctrl[2]
+            # U 帧功能码位于控制域第 1 字节（ctrl[0]：0x07/0x0B/0x13/0x23/0x43/0x83）
+            func = ctrl[0]
             info.frame_type = "U帧(控制帧)"
             info.detail = _U_FUNC.get(func, "未定义功能 %02X" % func)
         return info
@@ -404,6 +424,11 @@ def parse_link(fr: RawFrame, layout: Layout) -> LinkInfo:
         info.frame_type = "固定帧"
         info.link_addr = addr
         info.checksum_ok = fr.checksum_ok
+        if ctrl == 0xC7:
+            # 101 厂商登录帧：10 C7 ID-lo ID-hi CS 16（后两字节为 16 位设备编号，不是链路地址）
+            info.link_addr = None
+            info.detail = "PRM=1 厂商登录(0xC7) 设备ID=%d(0x%04X)" % (addr, addr)
+            return info
         prm = bool(ctrl & 0x40)
         func = ctrl & 0x0F
         if prm:

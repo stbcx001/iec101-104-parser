@@ -381,12 +381,105 @@ def _parse_file_dir(asdu, layout):
         asdu.note = "文件目录结构未识别，仅显示原始数据"
 
 
+# ---------------------------------------------------------------------------
+# 0xC8 切换定值区 / 0xCC 召唤任务 / 0xCD 召唤点 / 0xD0 召唤事件
+# ---------------------------------------------------------------------------
+def _parse_switch_zone(asdu, layout):
+    """0xC8 切换定值区：信息体地址 + 2 字节区号（小端）。"""
+    from .asdu import InfoObject
+    data = asdu.data
+    ioa_size = layout.ioa_size
+    need = ioa_size + 2
+    if len(data) < need:
+        asdu.note = "切换定值区报文长度不足(需要%d字节，实际%d字节)" % (need, len(data))
+        asdu.note_warn = True
+        return
+    ioa = int.from_bytes(data[:ioa_size], "little")
+    zone = int.from_bytes(data[ioa_size:ioa_size + 2], "little")
+    obj = InfoObject(ioa=ioa, kind="raw", raw=bytes(data[:need]))
+    obj.value = zone
+    obj.text = "区号=%d" % zone
+    asdu.objects = [obj]
+    asdu.note = "切换定值区：区号=%d" % zone
+
+
+def _parse_call_task(asdu, layout):
+    """0xCC 召唤任务：IOA + 参数(1) + 起始 CP56Time2a + 结束 CP56Time2a。"""
+    from .asdu import InfoObject
+    from . import timetags as T
+    data = asdu.data
+    ioa_size = layout.ioa_size
+    need = ioa_size + 1 + 14
+    if len(data) < need:
+        asdu.note = "召唤任务报文长度不足(需要%d字节，实际%d字节)" % (need, len(data))
+        asdu.note_warn = True
+        return
+    ioa = int.from_bytes(data[:ioa_size], "little")
+    param = data[ioa_size]
+    t_start = T.cp56_time2a(data[ioa_size + 1:ioa_size + 8])[0]
+    t_end = T.cp56_time2a(data[ioa_size + 8:ioa_size + 15])[0]
+    obj = InfoObject(ioa=ioa, kind="raw", raw=bytes(data[:need]))
+    obj.value = param
+    obj.time = t_start
+    obj.text = "任务类型=%d 起始=%s 结束=%s" % (param, t_start or "-", t_end or "-")
+    asdu.objects = [obj]
+    asdu.note = "召唤任务请求"
+
+
+def _parse_call_point(asdu, layout):
+    """0xCD 召唤点：count 个信息体地址（无前导 IOA，count 取自 VSQ 低 7 位）。"""
+    from .asdu import InfoObject
+    data = asdu.data
+    ioa_size = layout.ioa_size
+    count = asdu.count
+    need = count * ioa_size
+    if count == 0 or len(data) < need:
+        asdu.note = "召唤点报文长度不足(需要%d字节，实际%d字节)" % (need, len(data))
+        asdu.note_warn = True
+        return
+    objects = []
+    for i in range(count):
+        start = i * ioa_size
+        ioa = int.from_bytes(data[start:start + ioa_size], "little")
+        objects.append(InfoObject(ioa=ioa, kind="raw",
+                                  raw=bytes(data[start:start + ioa_size])))
+    asdu.objects = objects
+    asdu.note = "召唤点：共%d个" % count
+
+
+def _parse_call_event(asdu, layout):
+    """0xD0 召唤事件：IOA + 参数(2) + 起始 CP56Time2a + 结束 CP56Time2a。"""
+    from .asdu import InfoObject
+    from . import timetags as T
+    data = asdu.data
+    ioa_size = layout.ioa_size
+    need = ioa_size + 2 + 14
+    if len(data) < need:
+        asdu.note = "召唤事件报文长度不足(需要%d字节，实际%d字节)" % (need, len(data))
+        asdu.note_warn = True
+        return
+    ioa = int.from_bytes(data[:ioa_size], "little")
+    param = int.from_bytes(data[ioa_size:ioa_size + 2], "little")
+    t_start = T.cp56_time2a(data[ioa_size + 2:ioa_size + 9])[0]
+    t_end = T.cp56_time2a(data[ioa_size + 9:ioa_size + 16])[0]
+    obj = InfoObject(ioa=ioa, kind="raw", raw=bytes(data[:need]))
+    obj.value = param
+    obj.time = t_start
+    obj.text = "事件类型=%d 起始=%s 结束=%s" % (param, t_start or "-", t_end or "-")
+    asdu.objects = [obj]
+    asdu.note = "召唤事件请求"
+
+
 HANDLERS = {
     0x2A: _parse_fault_event,
+    0xC8: _parse_switch_zone,
     0xC9: _parse_setting_ack,
     0xCA: _parse_setting,
     0xCB: _parse_setting,
+    0xCC: _parse_call_task,
+    0xCD: _parse_call_point,
     0xCE: _parse_energy,
     0xCF: _parse_energy,
+    0xD0: _parse_call_event,
     0xD2: _parse_file_dir,
 }

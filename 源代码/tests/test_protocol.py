@@ -309,6 +309,74 @@ def main():
     check("逐帧解析结果一致", s104 == s101,
           next((i for i, (x, y) in enumerate(zip(s104, s101)) if x != y), "-"))
 
+    print("== 11. v2.3 协议升级（104 U 帧 / 101 TI64 / 厂商扩展 / 性能） ==")
+    # 11a. 104 U 帧功能码位于 ctrl[0]
+    for func, name in ((0x07, "STARTDT 激活"), (0x0B, "STARTDT 确认"), (0x13, "STOPDT 激活"),
+                       (0x23, "STOPDT 确认"), (0x43, "TESTFR 激活"), (0x83, "TESTFR 确认")):
+        uf, _ = F.extract_frames(bytes([0x68, 0x04, func, 0x00, 0x00, 0x00]))
+        info = F.parse_link(uf[0], F.layout_defaults("104")) if uf else None
+        check("104 U帧 " + name,
+              info is not None and info.frame_type == "U帧(控制帧)" and info.detail == name,
+              info.detail if info else "未识别")
+    # 11b. I 帧 L<6 畸形帧不再识别
+    fs_bad, left_bad = F.extract_frames(bytes([0x68, 0x04, 0x00, 0x00, 0x00, 0x00]))
+    check("104 畸形 I 帧(L=4)不识别", fs_bad == [] and left_bad == 6, (len(fs_bad), left_bad))
+
+    # 11c. TI=64 C_BO_TA_1：BSC(4)+CP56Time2a(7)，长度 11，无 QDS
+    lay104 = F.layout_defaults("104")
+    t64 = cp56(2026, 12, 23, 0, 30, 5, 123)
+    body = asdu(64, [(0x4001, b"\x01\x00\x00\x00" + t64)], cot=6)
+    a, _ = decode_one(body, layout=lay104)
+    check("TI64 元素长度=11", C.ELEMENT_SIZE.get(64) == 11, C.ELEMENT_SIZE.get(64))
+    check("TI64 BSC 值", bool(a.objects) and a.objects[0].text == "0x00000001",
+          a.objects[0].text if a.objects else "")
+    check("TI64 CP56 时标",
+          bool(a.objects) and a.objects[0].time == "2026-12-23 00:30:05.123",
+          a.objects[0].time if a.objects else "")
+    check("TI64 无品质字节", bool(a.objects) and a.objects[0].quality == "",
+          a.objects[0].quality if a.objects else "")
+
+    # 11d. 厂商扩展类型 0xC8/0xCC/0xCD/0xD0（101/104 共用 ASDU 层）
+    tt = cp56(2026, 12, 23, 0, 30, 5, 123)
+    a, _ = decode_one(asdu(0xC8, [(0x0000, b"\x02\x00")], cot=6), layout=lay104)
+    check("0xC8 切换定值区",
+          a.note == "切换定值区：区号=2" and bool(a.objects) and a.objects[0].text == "区号=2",
+          a.note)
+    a, _ = decode_one(asdu(0xCC, [(0x0000, bytes([3]) + tt + tt)], cot=6), layout=lay104)
+    check("0xCC 召唤任务",
+          a.note == "召唤任务请求" and bool(a.objects) and "任务类型=3" in a.objects[0].text
+          and "2026-12-23 00:30:05.123" in a.objects[0].text, a.note)
+    a, _ = decode_one(asdu(0xCD, [(0x6001, b""), (0x6002, b""), (0x6003, b"")], cot=6), layout=lay104)
+    check("0xCD 召唤点",
+          a.note == "召唤点：共3个" and [o.ioa for o in a.objects] == [0x6001, 0x6002, 0x6003],
+          a.note)
+    a, _ = decode_one(asdu(0xD0, [(0x0000, (0x0102).to_bytes(2, "little") + tt + tt)], cot=6), layout=lay104)
+    check("0xD0 召唤事件",
+          a.note == "召唤事件请求" and bool(a.objects) and "事件类型=258" in a.objects[0].text,
+          a.note)
+
+    # 11e. 101 厂商登录帧 10 C7 IDlo IDhi CS 16
+    lb = bytes([0xC7, 0x34, 0x12])
+    login = bytes([0x10]) + lb + bytes([sum(lb) & 0xFF, 0x16])
+    lf, _ = F.extract_frames(login)
+    linfo = F.parse_link(lf[0], F.Layout(proto="101", la_size=2, cot_size=2, ca_size=2, ioa_size=2)) \
+        if lf else None
+    check("101 厂商登录帧",
+          linfo is not None and "厂商登录(0xC7)" in linfo.detail and "0x1234" in linfo.detail,
+          linfo.detail if linfo else "未识别")
+
+    # 11f. 快速时间戳解析与旧 strptime 行为一致
+    check("快速时间戳解析",
+          str(engine.parse_ts("2026-12-02 09:23:11.372")) == "2026-12-02 09:23:11.372000",
+          str(engine.parse_ts("2026-12-02 09:23:11.372")))
+    check("快速时间戳解析(无毫秒)",
+          str(engine.parse_ts("2026-12-02 09:23:11")) == "2026-12-02 09:23:11",
+          str(engine.parse_ts("2026-12-02 09:23:11")))
+    check("快速时间戳解析(非法返回 None)", engine.parse_ts("not a time") is None)
+    parsed = engine.split_log_line("2026-12-02 09:23:11.372  TX_006 :  10 42 f3 00 35 16")
+    check("日志行 token 扫描",
+          parsed is not None and parsed[1] == "TX" and parsed[2] == bytes.fromhex("1042f3003516"))
+
     print("\n== 结果 ==")
     if FAIL:
         print("失败 %d 项：" % len(FAIL))

@@ -19,6 +19,8 @@ TS_RE = re.compile(
     r"^\s*(\d{4}[-/]\d{1,2}[-/]\d{1,2}[ T]\d{1,2}:\d{2}:\d{2}(?:[.,]\d{1,6})?)"
     r"\s*(.*)$")
 HEX_RE = re.compile(r"^(?:[0-9A-Fa-f]{2})$")
+# 一次扫描取出所有“恰好两位十六进制”的独立 token（等价于旧版 re.split + HEX_RE 过滤）
+_HEX_TOKEN_RE = re.compile(r"(?<![0-9A-Fa-f])[0-9A-Fa-f]{2}(?![0-9A-Fa-f])")
 DIR_PATTERNS = (
     (re.compile(r"(?<![A-Za-z0-9])RX(?![A-Za-z0-9])|接收|上行|↑"), "RX"),
     (re.compile(r"(?<![A-Za-z0-9])TX(?![A-Za-z0-9])|发送|下行|↓"), "TX"),
@@ -97,6 +99,20 @@ def parse_ts(ts):
     if not ts:
         return None
     ts = ts.strip()
+    # 快速路径：YYYY-MM-DD HH:MM:SS[.ffffff]（现场日志绝大多数是这种格式，
+    # 避免 strptime 的格式串解析与 locale 开销，带毫秒的报文可快数倍）
+    if (len(ts) >= 19 and ts[4] == "-" and ts[7] == "-"
+            and ts[10] in (" ", "T") and ts[13] == ":" and ts[16] == ":"):
+        try:
+            frac = ts[20:]
+            if len(ts) > 19 and (ts[19] != "." or not frac.isdigit() or len(frac) > 6):
+                raise ValueError
+            return datetime.datetime(
+                int(ts[0:4]), int(ts[5:7]), int(ts[8:10]),
+                int(ts[11:13]), int(ts[14:16]), int(ts[17:19]),
+                int(frac.ljust(6, "0")) if frac else 0)
+        except ValueError:
+            pass
     for fmt in TS_FORMATS:
         try:
             return datetime.datetime.strptime(ts, fmt)
@@ -168,10 +184,10 @@ def split_log_line(line):
         if pat.search(rest):
             direction = tag
             break
-    tokens = [t for t in re.split(r"[^0-9A-Fa-f]+", rest) if HEX_RE.match(t)]
+    tokens = _HEX_TOKEN_RE.findall(rest)
     if len(tokens) < 2:
         return None
-    return ts, direction, bytes(int(t, 16) for t in tokens)
+    return ts, direction, bytes.fromhex("".join(tokens))
 
 
 # ---------------------------------------------------------------------------

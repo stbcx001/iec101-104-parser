@@ -137,14 +137,17 @@ def _decode_element(ti, kind, raw, obj: InfoObject):
     if kind == C.K_BIT32:
         obj.value = int.from_bytes(bytes(raw[0:4]), "little")
         obj.text = "0x%08X" % obj.value
+        if ti == 64:
+            # C_BO_TA_1：BSC(4) + CP56Time2a(7)，结构中没有 QDS 品质字节
+            obj.time = T.cp56_time2a(raw[4:11])[0]
+            return
         qds = raw[4] if len(raw) > 4 else 0
         obj.quality = C.quality_text(qds)
         base = 5
-        if ti in (8, 33):
-            obj.time = T.cp24_time2a(raw[base:base + 3])[0] if ti == 8 else \
-                T.cp56_time2a(raw[base:base + 7])[0]
-        elif ti in (51, 64):
-            pass
+        if ti == 8:
+            obj.time = T.cp24_time2a(raw[base:base + 3])[0]
+        elif ti == 33:
+            obj.time = T.cp56_time2a(raw[base:base + 7])[0]
         return
     if kind in (C.K_NVA, C.K_SVA):
         raw_v = _i16(raw, 0)
@@ -239,7 +242,7 @@ def _decode_element(ti, kind, raw, obj: InfoObject):
         obj.extra["选择/执行"] = se
         if qu:
             obj.quality = "QU=%s" % C.QU_TEXT.get(qu, str(qu))
-        if ti in (58, 59, 60, 64):
+        if ti in (58, 59, 60):
             obj.time = T.cp56_time2a(raw[1:8])[0]
         return
     if kind == C.K_QOI:
